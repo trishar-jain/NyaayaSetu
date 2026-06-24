@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Aarav",
+        "class": "6",
+        "section": "B",
+        "score": 3,
+        "role": "Student"
+    },
+    {
+        "name": "sd",
+        "score": 1,
+        "class": "ds",
+        "section": "ds",
+        "role": "Student"
+    },
+    {
+        "name": "rd",
+        "score": 1,
+        "class": "12",
+        "section": "B",
+        "role": "Student"
+    },
+    {
+        "name": "dds",
+        "score": 0,
+        "class": "11",
+        "section": "B",
+        "role": "Student"
+    }
+]
